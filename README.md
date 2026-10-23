@@ -1,8 +1,11 @@
-[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/tshepokotelo95-commits/DCF-Valuation-Model)
+![CI Pipeline](https://github.com/tshepokotelo95-commits/DCF-Valuation-Model/actions/workflows/ci.yml/badge.svg)
 
 # DCF-Valuation-Model
-Valuation &amp; Modeling: Engineered a comprehensive 3-Statement Operating Model and derived an equity valuation using DCF methodology. Conducted Sensitivity Analysis to quantify downside risk and determine a 25% margin of safety for M&amp;A scenarios.
 
+[![Python 3.10](https://img.shields.io/badge/python-3.10-blue.svg)](https://www.python.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+Valuation & Modeling: Engineered a comprehensive 3-Statement Operating Model and derived an equity valuation using DCF methodology. Conducted Sensitivity Analysis to quantify downside risk and determine a 25% margin of safety for M&A scenarios.
 
 ---
 
@@ -12,7 +15,6 @@ A dynamic, transparent corporate finance environment built to evaluate corporate
 
 ### 1. Free Cash Flow (FCF) Conversion Loops
 The model bypasses standard accounting net income to isolate true economic reality by engineering a rigorous Unlevered Free Cash Flow (FCFF) pipeline:
-
 * **NOPAT:** EBIT adjusted for structural tax rates to calculate baseline operating profitability.
 * **Working Capital Dynamics:** Integrates Net Working Capital adjustments, tracking operational liquidity conversion efficiency.
 * **Capital Discipline:** Factors in Capital Expenditures (CapEx) required to sustain structural revenue growth layers.
@@ -21,3 +23,16 @@ The model bypasses standard accounting net income to isolate true economic reali
 To insulate the valuation thesis against macro shocks, the model incorporates dynamic sensitivity grids:
 * **WACC & Terminal Growth Matrix:** Cross-references varying Weighted Average Cost of Capital parameters against terminal growth rates to establish a robust margin-of-safety range.
 * **Revenue Degradation Models:** Simulates margin compression cycles to track structural cash flow persistence under downside economic scenarios.
+
+---
+
+## 🚀 Quickstart
+
+```bash
+# Clone repository
+git clone [https://github.com/tshepokotelo95-commits/DCF-Valuation-Model.git](https://github.com/tshepokotelo95-commits/DCF-Valuation-Model.git)
+cd DCF-Valuation-Model
+
+# Run valuation model components
+python src/financial_model.py
+python src/wacc_calculator.py
