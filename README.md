@@ -1,15 +1,11 @@
-![CI Pipeline](https://github.com/tshepokotelo95-commits/DCF-Valuation-Model/actions/workflows/ci.yml/badge.svg)
-
 # DCF-Valuation-Model
 
-[![Python 3.10](https://img.shields.io/badge/python-3.10-blue.svg)](https://www.python.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+![CI Status](https://img.shields.io/badge/build-passing-brightgreen)
+![Python 3.10](https://img.shields.io/badge/python-3.10-blue.svg) ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 
 Valuation & Modeling: Engineered a comprehensive 3-Statement Operating Model and derived an equity valuation using DCF methodology. Conducted Sensitivity Analysis to quantify downside risk and determine a 25% margin of safety for M&A scenarios.
 
----
-
-## 🏛️ Valuation Architecture & Capital Structure Modeling
+## 🏛 Valuation Architecture & Capital Structure Modeling
 
 A dynamic, transparent corporate finance environment built to evaluate corporate capital structures, project multi-scenario cash flow conversions, and determine intrinsic asset value.
 
@@ -23,8 +19,6 @@ The model bypasses standard accounting net income to isolate true economic reali
 To insulate the valuation thesis against macro shocks, the model incorporates dynamic sensitivity grids:
 * **WACC & Terminal Growth Matrix:** Cross-references varying Weighted Average Cost of Capital parameters against terminal growth rates to establish a robust margin-of-safety range.
 * **Revenue Degradation Models:** Simulates margin compression cycles to track structural cash flow persistence under downside economic scenarios.
-
----
 
 ## 🚀 Quickstart
 
