@@ -31,7 +31,7 @@ To insulate the valuation thesis against macro shocks, the model incorporates dy
 
 ### 1. Unlevered Free Cash Flow (FCFF)
 
-$$\text{FCFF} = \text{EBIT}(1 - T_c) + \text{D\&A} - \Delta \text{NWC} - \text{CapEx}$$
+$$\text{FCFF} = \text{EBIT}(1 - T_c) + \text{DA} - \Delta \text{NWC} - \text{CapEx}$$
 
 ### 2. Enterprise Value & Gordon Growth Terminal Value
 
